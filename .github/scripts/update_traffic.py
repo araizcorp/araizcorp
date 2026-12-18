@@ -1,12 +1,21 @@
-import base64, json, os, re, urllib.request
+import json, os, re, urllib.request
 from datetime import datetime, timezone
 
 TOKEN = os.environ.get("TRAFFIC_TOKEN") or os.environ.get("GITHUB_TOKEN")
-HEADERS = {"Authorization": f"token {TOKEN}", "User-Agent": "AraizCorp-Traffic", "Accept": "application/vnd.github+json"}
+if not TOKEN:
+    raise SystemExit("TRAFFIC_TOKEN is not configured")
+
+HEADERS = {
+    "Authorization": f"Bearer {TOKEN}",
+    "User-Agent": "AraizCorp-Traffic",
+    "Accept": "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+}
 
 def gh_get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=15) as r:
-        return json.load(r)
+    request = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=20) as response:
+        return json.load(response)
 
 repos = gh_get("https://api.github.com/users/araizcorp/repos?per_page=100")
 rows = []
@@ -15,42 +24,60 @@ for repo in repos:
         continue
     name = repo["name"]
     try:
-        cl = gh_get(f"https://api.github.com/repos/araizcorp/{name}/traffic/clones")
-        vw = gh_get(f"https://api.github.com/repos/araizcorp/{name}/traffic/views")
-        rows.append({
-            "name": name, "url": repo["html_url"], "stars": repo["stargazers_count"],
-            "clones": cl["count"], "unique_cloners": cl["uniques"],
-            "views": vw["count"], "unique_visitors": vw["uniques"],
-        })
-    except Exception:
-        pass
+        clones = gh_get(f"https://api.github.com/repos/araizcorp/{name}/traffic/clones")
+        views = gh_get(f"https://api.github.com/repos/araizcorp/{name}/traffic/views")
+    except Exception as exc:
+        print(f"Skipping {name}: {exc}")
+        continue
+    rows.append({
+        "name": name,
+        "url": repo["html_url"],
+        "stars": int(repo["stargazers_count"]),
+        "forks": int(repo["forks_count"]),
+        "clones": int(clones["count"]),
+        "unique_cloners": int(clones["uniques"]),
+        "views": int(views["count"]),
+        "unique_visitors": int(views["uniques"]),
+    })
 
 if not rows:
-    raise SystemExit("No traffic data returned (check TRAFFIC_TOKEN secret)")
+    raise SystemExit("No traffic data returned; verify TRAFFIC_TOKEN permissions")
 
-rows.sort(key=lambda x: (x["clones"], x["views"]), reverse=True)
-tot_clones = sum(r["clones"] for r in rows)
-tot_uniq_cl = sum(r["unique_cloners"] for r in rows)
-tot_views = sum(r["views"] for r in rows)
-tot_stars = sum(r["stars"] for r in rows)
+rows.sort(key=lambda item: (item["clones"], item["views"]), reverse=True)
 now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+summary = {
+    "updated_at": now,
+    "window_days": 14,
+    "total_clones": sum(item["clones"] for item in rows),
+    "total_views": sum(item["views"] for item in rows),
+    "tools": {item["name"]: item for item in rows},
+}
+with open("traffic_summary.json", "w", encoding="utf-8") as handle:
+    json.dump(summary, handle, indent=2, ensure_ascii=False)
+    handle.write("\n")
 
 lines = [
     "<!-- TRAFFIC_START -->",
-    "## Live Repository Traffic & Impact (14-Day Rolling + History)",
+    "## Live Repository Traffic (14-day rolling window)",
     "",
-    f"**Total across public repos:** `{tot_clones}` clones (`{tot_uniq_cl}` unique cloners) · `{tot_views}` views · `{tot_stars}` stars *(Updated: {now})*",
+    f"**Total across public repos:** \`{summary['total_clones']}\` clones · \`{summary['total_views']}\` views *(Updated: {now})*",
     "",
-    "| Repository | Clones | Unique Cloners | Views | Stars |",
-    "|---|---:|---:|---:|---:|",
+    "| Repository | Clones | Unique cloners | Views | Unique visitors | Stars | Forks |",
+    "|---|---:|---:|---:|---:|---:|---:|",
 ]
-for r in rows:
-    lines.append(f"| [{r['name']}]({r['url']}) | {r['clones']} | {r['unique_cloners']} | {r['views']} | {r['stars']} |")
+for item in rows:
+    lines.append(
+        f"| [{item['name']}]({item['url']}) | {item['clones']} | {item['unique_cloners']} | "
+        f"{item['views']} | {item['unique_visitors']} | {item['stars']} | {item['forks']} |"
+    )
 lines.append("<!-- TRAFFIC_END -->")
 block = "\n".join(lines)
 
-with open("README.md", "r", encoding="utf-8") as f:
-    readme = f.read()
-readme = re.sub(r"<!-- TRAFFIC_START -->.*?<!-- TRAFFIC_END -->", block, readme, flags=re.DOTALL)
-with open("README.md", "w", encoding="utf-8") as f:
-    f.write(readme)
+with open("README.md", "r", encoding="utf-8") as handle:
+    readme = handle.read()
+if "<!-- TRAFFIC_START -->" in readme:
+    readme = re.sub(r"<!-- TRAFFIC_START -->.*?<!-- TRAFFIC_END -->", block, readme, flags=re.DOTALL)
+else:
+    readme = readme.rstrip() + "\n\n" + block + "\n"
+with open("README.md", "w", encoding="utf-8") as handle:
+    handle.write(readme)
