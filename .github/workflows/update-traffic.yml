@@ -1,0 +1,35 @@
+name: Update repository traffic
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+  push:
+    paths:
+      - ".github/scripts/update_traffic.py"
+      - ".github/workflows/update-traffic.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repository-traffic
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect aggregate GitHub traffic
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: python3 .github/scripts/update_traffic.py
+      - name: Commit public aggregate counters
+        run: |
+          git config user.name "AraizCorp Traffic Bot"
+          git config user.email "160782294+araizcorp@users.noreply.github.com"
+          git add README.md traffic_summary.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update aggregate repository traffic"
+          git push
