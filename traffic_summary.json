@@ -1,0 +1,91 @@
+{
+  "updated_at": "2026-12-18T18:53:24Z",
+  "total_clones": 1043,
+  "total_views": 826,
+  "tools": {
+    "active-directory-redteam-playbook": {
+      "clones": 9,
+      "unique_cloners": 9,
+      "views": 6,
+      "unique_visitors": 5
+    },
+    "araizcorp": {
+      "clones": 6,
+      "unique_cloners": 6,
+      "views": 0,
+      "unique_visitors": 0
+    },
+    "araizcorp-writeups": {
+      "clones": 132,
+      "unique_cloners": 66,
+      "views": 52,
+      "unique_visitors": 23
+    },
+    "CVE-2026-105519-JANUS-IIS": {
+      "clones": 0,
+      "unique_cloners": 0,
+      "views": 4,
+      "unique_visitors": 1
+    },
+    "CVE-2026-123158-SALTPHANTOM-SSH": {
+      "clones": 169,
+      "unique_cloners": 114,
+      "views": 163,
+      "unique_visitors": 20
+    },
+    "CVE-2026-142748-ORPHEUS-IIS": {
+      "clones": 442,
+      "unique_cloners": 333,
+      "views": 390,
+      "unique_visitors": 162
+    },
+    "CVE-2026-63077-HADES-TC": {
+      "clones": 0,
+      "unique_cloners": 0,
+      "views": 0,
+      "unique_visitors": 0
+    },
+    "CVE-2026-88235-DAEDALUS-CBS": {
+      "clones": 237,
+      "unique_cloners": 181,
+      "views": 188,
+      "unique_visitors": 69
+    },
+    "hackthebox-tryhackme-writeups": {
+      "clones": 9,
+      "unique_cloners": 8,
+      "views": 6,
+      "unique_visitors": 2
+    },
+    "keyring": {
+      "clones": 3,
+      "unique_cloners": 3,
+      "views": 1,
+      "unique_visitors": 1
+    },
+    "linux-privilege-escalation-playbook": {
+      "clones": 15,
+      "unique_cloners": 12,
+      "views": 12,
+      "unique_visitors": 5
+    },
+    "MORRIGAN-ADCS": {
+      "clones": 0,
+      "unique_cloners": 0,
+      "views": 0,
+      "unique_visitors": 0
+    },
+    "redteam-pivoting-and-tunneling": {
+      "clones": 9,
+      "unique_cloners": 9,
+      "views": 1,
+      "unique_visitors": 1
+    },
+    "Serket": {
+      "clones": 12,
+      "unique_cloners": 9,
+      "views": 3,
+      "unique_visitors": 1
+    }
+  }
+}
