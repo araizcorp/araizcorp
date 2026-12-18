@@ -34,6 +34,28 @@ AraizCorp LLC develops practical resources for penetration testers, red team ope
 
 - [File Signatures & Magic Bytes Cheat Sheet](https://github.com/araizcorp/araizcorp/blob/main/cheatsheets/file-signatures-and-magic-bytes.md) — forensic triage, file identification and embedded content discovery.
 
+<!-- TRAFFIC_START -->
+## Live Repository Traffic & Impact (14-Day Rolling + History)
+
+**Total across public repos:** `1043` clones (`750` unique cloners) · `826` views · `2` stars *(Updated: 2026-12-18 16:57 UTC)*
+
+| Repository | Clones | Unique Cloners | Views | Stars |
+|---|---:|---:|---:|---:|
+| [CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS) | 442 | 333 | 390 | 0 |
+| [CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS) | 237 | 181 | 188 | 1 |
+| [CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH) | 169 | 114 | 163 | 0 |
+| [araizcorp-writeups](https://github.com/araizcorp/araizcorp-writeups) | 132 | 66 | 52 | 0 |
+| [linux-privilege-escalation-playbook](https://github.com/araizcorp/linux-privilege-escalation-playbook) | 15 | 12 | 12 | 1 |
+| [Serket](https://github.com/araizcorp/Serket) | 12 | 9 | 3 | 0 |
+| [active-directory-redteam-playbook](https://github.com/araizcorp/active-directory-redteam-playbook) | 9 | 9 | 6 | 0 |
+| [hackthebox-tryhackme-writeups](https://github.com/araizcorp/hackthebox-tryhackme-writeups) | 9 | 8 | 6 | 0 |
+| [redteam-pivoting-and-tunneling](https://github.com/araizcorp/redteam-pivoting-and-tunneling) | 9 | 9 | 1 | 0 |
+| [araizcorp](https://github.com/araizcorp/araizcorp) | 6 | 6 | 0 | 0 |
+| [keyring](https://github.com/araizcorp/keyring) | 3 | 3 | 1 | 0 |
+| [CVE-2026-105519-JANUS-IIS](https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS) | 0 | 0 | 4 | 0 |
+| [CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC) | 0 | 0 | 0 | 0 |
+<!-- TRAFFIC_END -->
+
 ## AraizCorp Academy
 
 The Academy contains structured technical material and the complete writeup catalog. Retired-machine material follows the platform publication rules. Writeups for active machines remain protected until publication is permitted.
