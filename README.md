@@ -1,5 +1,8 @@
 # AraizCorp
 
+> ⭐ **If any of these tools or research helped you, leaving a Star on the repository is hugely appreciated — it lets me know this work is useful and motivates me to keep building and sharing more.**
+
+
 <p align="center">
   <strong>Offensive security research, practical training and open technical resources.</strong>
 </p>
@@ -76,8 +79,3 @@ All material is intended for systems you own or are explicitly authorized to tes
 - Medium: [@araizcorp](https://medium.com/@araizcorp)
 
 <p align="center"><sub>© 2026 AraizCorp LLC</sub></p>
-
-
----
-
-> ⭐ **If any of these tools or research helped you, leaving a Star on the repository is hugely appreciated — it lets me know this work is useful and motivates me to keep building and sharing more.**
