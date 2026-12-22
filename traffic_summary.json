@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21T09:41:58Z",
-  "total_clones": 2870,
-  "total_views": 1999,
+  "updated_at": "2026-12-22T08:43:31Z",
+  "total_clones": 3215,
+  "total_views": 2106,
   "tools": {
     "active-directory-redteam-playbook": {
-      "clones": 5,
-      "unique_cloners": 5,
+      "clones": 6,
+      "unique_cloners": 6,
       "views": 14,
       "unique_visitors": 8
     },
     "araizcorp": {
-      "clones": 113,
-      "unique_cloners": 50,
-      "views": 5,
+      "clones": 136,
+      "unique_cloners": 61,
+      "views": 7,
       "unique_visitors": 3
     },
     "araizcorp-writeups": {
@@ -22,22 +22,22 @@
       "unique_visitors": 26
     },
     "crack-dovecot": {
-      "clones": 55,
-      "unique_cloners": 33,
+      "clones": 67,
+      "unique_cloners": 40,
       "views": 3,
       "unique_visitors": 2
     },
     "CVE-2021-42278-CVE-2021-42287-FROSTPAC": {
-      "clones": 71,
-      "unique_cloners": 51,
-      "views": 100,
-      "unique_visitors": 5
+      "clones": 132,
+      "unique_cloners": 91,
+      "views": 132,
+      "unique_visitors": 8
     },
     "CVE-2026-105519-JANUS-IIS": {
-      "clones": 65,
-      "unique_cloners": 63,
-      "views": 17,
-      "unique_visitors": 6
+      "clones": 79,
+      "unique_cloners": 77,
+      "views": 20,
+      "unique_visitors": 9
     },
     "CVE-2026-123158-SALTPHANTOM-SSH": {
       "clones": 234,
@@ -46,10 +46,10 @@
       "unique_visitors": 33
     },
     "CVE-2026-142748-ORPHEUS-IIS": {
-      "clones": 578,
-      "unique_cloners": 424,
-      "views": 479,
-      "unique_visitors": 203
+      "clones": 635,
+      "unique_cloners": 456,
+      "views": 505,
+      "unique_visitors": 212
     },
     "CVE-2026-22200-THREADFALL": {
       "clones": 181,
@@ -64,44 +64,44 @@
       "unique_visitors": 27
     },
     "CVE-2026-42271-MCPFORGE": {
-      "clones": 241,
-      "unique_cloners": 149,
-      "views": 203,
-      "unique_visitors": 26
-    },
-    "CVE-2026-54121-MORRIGAN-ADCS": {
-      "clones": 127,
-      "unique_cloners": 81,
-      "views": 70,
-      "unique_visitors": 34
-    },
-    "CVE-2026-63077-HADES-TC": {
-      "clones": 171,
-      "unique_cloners": 117,
-      "views": 53,
+      "clones": 271,
+      "unique_cloners": 166,
+      "views": 209,
       "unique_visitors": 30
     },
+    "CVE-2026-54121-MORRIGAN-ADCS": {
+      "clones": 165,
+      "unique_cloners": 104,
+      "views": 86,
+      "unique_visitors": 43
+    },
+    "CVE-2026-63077-HADES-TC": {
+      "clones": 195,
+      "unique_cloners": 138,
+      "views": 70,
+      "unique_visitors": 38
+    },
     "CVE-2026-88235-DAEDALUS-CBS": {
-      "clones": 338,
-      "unique_cloners": 235,
-      "views": 265,
-      "unique_visitors": 87
+      "clones": 349,
+      "unique_cloners": 245,
+      "views": 269,
+      "unique_visitors": 90
     },
     "CVE-2026-9198-FLOWWEAVER": {
-      "clones": 233,
-      "unique_cloners": 141,
-      "views": 201,
-      "unique_visitors": 23
+      "clones": 266,
+      "unique_cloners": 159,
+      "views": 203,
+      "unique_visitors": 24
     },
     "hackthebox-tryhackme-writeups": {
-      "clones": 12,
-      "unique_cloners": 11,
+      "clones": 13,
+      "unique_cloners": 12,
       "views": 12,
       "unique_visitors": 5
     },
     "keyring": {
-      "clones": 2,
-      "unique_cloners": 2,
+      "clones": 3,
+      "unique_cloners": 3,
       "views": 0,
       "unique_visitors": 0
     },
@@ -112,8 +112,8 @@
       "unique_visitors": 4
     },
     "NO-CVE-FROSTWIRE": {
-      "clones": 43,
-      "unique_cloners": 26,
+      "clones": 80,
+      "unique_cloners": 48,
       "views": 6,
       "unique_visitors": 2
     },
@@ -124,15 +124,15 @@
       "unique_visitors": 6
     },
     "redteam-pivoting-and-tunneling": {
-      "clones": 5,
-      "unique_cloners": 5,
+      "clones": 6,
+      "unique_cloners": 6,
       "views": 6,
       "unique_visitors": 6
     },
     "Serket": {
-      "clones": 44,
-      "unique_cloners": 27,
-      "views": 7,
+      "clones": 45,
+      "unique_cloners": 28,
+      "views": 6,
       "unique_visitors": 2
     }
   }
