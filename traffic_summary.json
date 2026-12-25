@@ -1,102 +1,132 @@
 {
-  "updated_at": "2026-12-23T10:40:04Z",
-  "total_clones": 3550,
-  "total_views": 2201,
+  "updated_at": "2026-12-25T20:54:23Z",
+  "total_clones": 3969,
+  "total_views": 2460,
   "tools": {
     "active-directory-redteam-playbook": {
-      "clones": 8,
-      "unique_cloners": 8,
+      "clones": 12,
+      "unique_cloners": 11,
       "views": 16,
       "unique_visitors": 9
     },
     "araizcorp": {
-      "clones": 156,
-      "unique_cloners": 68,
-      "views": 7,
-      "unique_visitors": 3
+      "clones": 173,
+      "unique_cloners": 72,
+      "views": 10,
+      "unique_visitors": 6
     },
     "araizcorp-writeups": {
-      "clones": 143,
+      "clones": 142,
       "unique_cloners": 76,
-      "views": 71,
-      "unique_visitors": 29
+      "views": 73,
+      "unique_visitors": 31
     },
     "crack-dovecot": {
-      "clones": 69,
-      "unique_cloners": 42,
+      "clones": 71,
+      "unique_cloners": 44,
       "views": 3,
       "unique_visitors": 2
     },
     "CVE-2021-42278-CVE-2021-42287-FROSTPAC": {
-      "clones": 142,
-      "unique_cloners": 100,
-      "views": 133,
-      "unique_visitors": 8
+      "clones": 152,
+      "unique_cloners": 106,
+      "views": 135,
+      "unique_visitors": 10
     },
     "CVE-2026-105519-JANUS-IIS": {
-      "clones": 88,
-      "unique_cloners": 86,
-      "views": 23,
-      "unique_visitors": 12
+      "clones": 99,
+      "unique_cloners": 96,
+      "views": 26,
+      "unique_visitors": 15
     },
     "CVE-2026-123158-SALTPHANTOM-SSH": {
-      "clones": 250,
-      "unique_cloners": 157,
-      "views": 204,
-      "unique_visitors": 37
+      "clones": 253,
+      "unique_cloners": 160,
+      "views": 205,
+      "unique_visitors": 38
     },
     "CVE-2026-142748-ORPHEUS-IIS": {
-      "clones": 675,
-      "unique_cloners": 489,
-      "views": 528,
-      "unique_visitors": 226
+      "clones": 726,
+      "unique_cloners": 531,
+      "views": 585,
+      "unique_visitors": 247
     },
     "CVE-2026-22200-THREADFALL": {
-      "clones": 208,
-      "unique_cloners": 134,
-      "views": 36,
-      "unique_visitors": 25
+      "clones": 222,
+      "unique_cloners": 145,
+      "views": 42,
+      "unique_visitors": 27
     },
     "CVE-2026-24061-ROOTLINE": {
-      "clones": 219,
-      "unique_cloners": 145,
-      "views": 251,
-      "unique_visitors": 34
+      "clones": 227,
+      "unique_cloners": 151,
+      "views": 257,
+      "unique_visitors": 36
     },
     "CVE-2026-42271-MCPFORGE": {
-      "clones": 287,
-      "unique_cloners": 176,
-      "views": 214,
-      "unique_visitors": 32
+      "clones": 298,
+      "unique_cloners": 184,
+      "views": 221,
+      "unique_visitors": 37
     },
     "CVE-2026-54121-MORRIGAN-ADCS": {
-      "clones": 176,
-      "unique_cloners": 113,
-      "views": 93,
-      "unique_visitors": 45
+      "clones": 206,
+      "unique_cloners": 140,
+      "views": 103,
+      "unique_visitors": 50
     },
     "CVE-2026-63077-HADES-TC": {
-      "clones": 212,
-      "unique_cloners": 150,
-      "views": 75,
-      "unique_visitors": 43
+      "clones": 260,
+      "unique_cloners": 186,
+      "views": 96,
+      "unique_visitors": 53
     },
     "CVE-2026-88235-DAEDALUS-CBS": {
-      "clones": 365,
-      "unique_cloners": 261,
-      "views": 284,
-      "unique_visitors": 97
+      "clones": 383,
+      "unique_cloners": 281,
+      "views": 305,
+      "unique_visitors": 104
     },
     "CVE-2026-9198-FLOWWEAVER": {
-      "clones": 274,
-      "unique_cloners": 161,
-      "views": 205,
-      "unique_visitors": 26
+      "clones": 283,
+      "unique_cloners": 168,
+      "views": 209,
+      "unique_visitors": 28
+    },
+    "FailStation-FWFORGE": {
+      "clones": 34,
+      "unique_cloners": 25,
+      "views": 99,
+      "unique_visitors": 3
+    },
+    "FailStation-JINJAINJECT": {
+      "clones": 27,
+      "unique_cloners": 18,
+      "views": 1,
+      "unique_visitors": 1
+    },
+    "FailStation-JINJARUN": {
+      "clones": 31,
+      "unique_cloners": 19,
+      "views": 1,
+      "unique_visitors": 1
+    },
+    "FailStation-LUAEXEC": {
+      "clones": 52,
+      "unique_cloners": 35,
+      "views": 2,
+      "unique_visitors": 2
+    },
+    "FailStation-MYSQLCLIENT": {
+      "clones": 28,
+      "unique_cloners": 20,
+      "views": 2,
+      "unique_visitors": 1
     },
     "hackthebox-tryhackme-writeups": {
-      "clones": 17,
-      "unique_cloners": 16,
-      "views": 12,
+      "clones": 19,
+      "unique_cloners": 18,
+      "views": 16,
       "unique_visitors": 5
     },
     "keyring": {
@@ -106,32 +136,32 @@
       "unique_visitors": 0
     },
     "linux-privilege-escalation-playbook": {
-      "clones": 19,
+      "clones": 16,
       "unique_cloners": 16,
-      "views": 11,
-      "unique_visitors": 4
+      "views": 8,
+      "unique_visitors": 3
     },
     "NO-CVE-FROSTWIRE": {
-      "clones": 88,
-      "unique_cloners": 54,
+      "clones": 90,
+      "unique_cloners": 56,
       "views": 6,
       "unique_visitors": 2
     },
     "RDPWEAVER": {
-      "clones": 95,
-      "unique_cloners": 63,
-      "views": 17,
-      "unique_visitors": 8
+      "clones": 103,
+      "unique_cloners": 69,
+      "views": 26,
+      "unique_visitors": 9
     },
     "redteam-pivoting-and-tunneling": {
       "clones": 8,
       "unique_cloners": 8,
-      "views": 6,
-      "unique_visitors": 6
+      "views": 7,
+      "unique_visitors": 7
     },
     "Serket": {
-      "clones": 46,
-      "unique_cloners": 29,
+      "clones": 49,
+      "unique_cloners": 32,
       "views": 6,
       "unique_visitors": 2
     }
