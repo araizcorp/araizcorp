@@ -38,25 +38,42 @@ AraizCorp LLC develops practical resources for penetration testers, red team ope
 - [File Signatures & Magic Bytes Cheat Sheet](https://github.com/araizcorp/araizcorp/blob/main/cheatsheets/file-signatures-and-magic-bytes.md) — forensic triage, file identification and embedded content discovery.
 
 <!-- TRAFFIC_START -->
-## Live Repository Traffic & Impact (14-Day Rolling + History)
+## Live Repository Traffic (14-day rolling window)
 
-**Total across public repos:** `1043` clones (`750` unique cloners) · `826` views · `2` stars *(Updated: 2026-12-18 16:57 UTC)*
+**Total across public repos:** \`4225\` clones · \`2533\` views *(Updated: 2026-12-26 13:34 UTC)*
 
-| Repository | Clones | Unique Cloners | Views | Stars |
-|---|---:|---:|---:|---:|
-| [CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS) | 442 | 333 | 390 | 0 |
-| [CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS) | 237 | 181 | 188 | 1 |
-| [CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH) | 169 | 114 | 163 | 0 |
-| [araizcorp-writeups](https://github.com/araizcorp/araizcorp-writeups) | 132 | 66 | 52 | 0 |
-| [linux-privilege-escalation-playbook](https://github.com/araizcorp/linux-privilege-escalation-playbook) | 15 | 12 | 12 | 1 |
-| [Serket](https://github.com/araizcorp/Serket) | 12 | 9 | 3 | 0 |
-| [active-directory-redteam-playbook](https://github.com/araizcorp/active-directory-redteam-playbook) | 9 | 9 | 6 | 0 |
-| [hackthebox-tryhackme-writeups](https://github.com/araizcorp/hackthebox-tryhackme-writeups) | 9 | 8 | 6 | 0 |
-| [redteam-pivoting-and-tunneling](https://github.com/araizcorp/redteam-pivoting-and-tunneling) | 9 | 9 | 1 | 0 |
-| [araizcorp](https://github.com/araizcorp/araizcorp) | 6 | 6 | 0 | 0 |
-| [keyring](https://github.com/araizcorp/keyring) | 3 | 3 | 1 | 0 |
-| [CVE-2026-105519-JANUS-IIS](https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS) | 0 | 0 | 4 | 0 |
-| [CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC) | 0 | 0 | 0 | 0 |
+| Repository | Clones | Unique cloners | Views | Unique visitors | Stars | Forks |
+|---|---:|---:|---:|---:|---:|---:|
+| [CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS) | 743 | 547 | 593 | 252 | 1 | 1 |
+| [CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS) | 387 | 286 | 312 | 108 | 1 | 0 |
+| [CVE-2026-42271-MCPFORGE](https://github.com/araizcorp/CVE-2026-42271-MCPFORGE) | 305 | 190 | 227 | 40 | 2 | 0 |
+| [CVE-2026-9198-FLOWWEAVER](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER) | 288 | 172 | 209 | 28 | 0 | 0 |
+| [CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC) | 281 | 205 | 103 | 57 | 0 | 0 |
+| [CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH) | 253 | 160 | 205 | 38 | 0 | 0 |
+| [CVE-2026-24061-ROOTLINE](https://github.com/araizcorp/CVE-2026-24061-ROOTLINE) | 230 | 153 | 260 | 37 | 0 | 0 |
+| [CVE-2026-22200-THREADFALL](https://github.com/araizcorp/CVE-2026-22200-THREADFALL) | 226 | 148 | 42 | 27 | 0 | 0 |
+| [CVE-2026-54121-MORRIGAN-ADCS](https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS) | 212 | 145 | 108 | 52 | 1 | 1 |
+| [araizcorp](https://github.com/araizcorp/araizcorp) | 182 | 75 | 12 | 7 | 0 | 0 |
+| [CVE-2021-42278-CVE-2021-42287-FROSTPAC](https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC) | 152 | 106 | 135 | 10 | 0 | 0 |
+| [araizcorp-writeups](https://github.com/araizcorp/araizcorp-writeups) | 143 | 77 | 78 | 34 | 0 | 0 |
+| [RDPWEAVER](https://github.com/araizcorp/RDPWEAVER) | 106 | 72 | 27 | 10 | 1 | 0 |
+| [CVE-2026-105519-JANUS-IIS](https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS) | 101 | 97 | 27 | 16 | 0 | 0 |
+| [NO-CVE-FROSTWIRE](https://github.com/araizcorp/NO-CVE-FROSTWIRE) | 90 | 56 | 6 | 2 | 0 | 0 |
+| [crack-dovecot](https://github.com/araizcorp/crack-dovecot) | 72 | 45 | 3 | 2 | 0 | 0 |
+| [FailStation-LUAEXEC](https://github.com/araizcorp/FailStation-LUAEXEC) | 70 | 46 | 3 | 3 | 0 | 0 |
+| [FailStation-FWFORGE](https://github.com/araizcorp/FailStation-FWFORGE) | 54 | 39 | 106 | 7 | 0 | 0 |
+| [StackSentry](https://github.com/araizcorp/StackSentry) | 53 | 26 | 11 | 3 | 0 | 0 |
+| [FailStation-MYSQLCLIENT](https://github.com/araizcorp/FailStation-MYSQLCLIENT) | 49 | 34 | 2 | 1 | 0 | 0 |
+| [Serket](https://github.com/araizcorp/Serket) | 46 | 30 | 6 | 2 | 1 | 0 |
+| [FailStation-JINJARUN](https://github.com/araizcorp/FailStation-JINJARUN) | 45 | 29 | 2 | 2 | 0 | 0 |
+| [ParamStrike](https://github.com/araizcorp/ParamStrike) | 42 | 21 | 5 | 1 | 0 | 0 |
+| [FailStation-JINJAINJECT](https://github.com/araizcorp/FailStation-JINJAINJECT) | 33 | 23 | 3 | 2 | 0 | 0 |
+| [hackthebox-tryhackme-writeups](https://github.com/araizcorp/hackthebox-tryhackme-writeups) | 20 | 19 | 18 | 7 | 0 | 0 |
+| [linux-privilege-escalation-playbook](https://github.com/araizcorp/linux-privilege-escalation-playbook) | 17 | 16 | 7 | 3 | 1 | 0 |
+| [active-directory-redteam-playbook](https://github.com/araizcorp/active-directory-redteam-playbook) | 12 | 11 | 16 | 9 | 0 | 0 |
+| [redteam-pivoting-and-tunneling](https://github.com/araizcorp/redteam-pivoting-and-tunneling) | 8 | 8 | 7 | 7 | 0 | 0 |
+| [keyring](https://github.com/araizcorp/keyring) | 5 | 5 | 0 | 0 | 0 | 0 |
+| [FrostBuster](https://github.com/araizcorp/FrostBuster) | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- TRAFFIC_END -->
 
 ## AraizCorp Academy
