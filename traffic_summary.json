@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 22:10 UTC",
+  "updated_at": "2026-12-27 06:08 UTC",
   "window_days": 14,
-  "total_clones": 4225,
-  "total_views": 2533,
+  "total_clones": 4251,
+  "total_views": 2534,
   "tools": {
     "CVE-2026-142748-ORPHEUS-IIS": {
       "name": "CVE-2026-142748-ORPHEUS-IIS",
@@ -29,10 +29,10 @@
       "url": "https://github.com/araizcorp/CVE-2026-42271-MCPFORGE",
       "stars": 2,
       "forks": 0,
-      "clones": 305,
-      "unique_cloners": 190,
-      "views": 227,
-      "unique_visitors": 40
+      "clones": 311,
+      "unique_cloners": 196,
+      "views": 230,
+      "unique_visitors": 42
     },
     "CVE-2026-9198-FLOWWEAVER": {
       "name": "CVE-2026-9198-FLOWWEAVER",
@@ -64,35 +64,35 @@
       "views": 205,
       "unique_visitors": 38
     },
-    "CVE-2026-24061-ROOTLINE": {
-      "name": "CVE-2026-24061-ROOTLINE",
-      "url": "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE",
-      "stars": 0,
-      "forks": 0,
-      "clones": 230,
-      "unique_cloners": 153,
-      "views": 260,
-      "unique_visitors": 37
-    },
     "CVE-2026-22200-THREADFALL": {
       "name": "CVE-2026-22200-THREADFALL",
       "url": "https://github.com/araizcorp/CVE-2026-22200-THREADFALL",
       "stars": 0,
       "forks": 0,
-      "clones": 226,
-      "unique_cloners": 148,
+      "clones": 237,
+      "unique_cloners": 156,
       "views": 42,
       "unique_visitors": 27
+    },
+    "CVE-2026-24061-ROOTLINE": {
+      "name": "CVE-2026-24061-ROOTLINE",
+      "url": "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE",
+      "stars": 0,
+      "forks": 0,
+      "clones": 236,
+      "unique_cloners": 158,
+      "views": 260,
+      "unique_visitors": 37
     },
     "CVE-2026-54121-MORRIGAN-ADCS": {
       "name": "CVE-2026-54121-MORRIGAN-ADCS",
       "url": "https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS",
       "stars": 1,
       "forks": 1,
-      "clones": 212,
-      "unique_cloners": 145,
-      "views": 108,
-      "unique_visitors": 52
+      "clones": 219,
+      "unique_cloners": 151,
+      "views": 111,
+      "unique_visitors": 54
     },
     "araizcorp": {
       "name": "araizcorp",
@@ -119,18 +119,18 @@
       "url": "https://github.com/araizcorp/araizcorp-writeups",
       "stars": 0,
       "forks": 0,
-      "clones": 143,
-      "unique_cloners": 77,
-      "views": 78,
-      "unique_visitors": 34
+      "clones": 116,
+      "unique_cloners": 64,
+      "views": 73,
+      "unique_visitors": 32
     },
     "RDPWEAVER": {
       "name": "RDPWEAVER",
       "url": "https://github.com/araizcorp/RDPWEAVER",
       "stars": 1,
       "forks": 0,
-      "clones": 106,
-      "unique_cloners": 72,
+      "clones": 110,
+      "unique_cloners": 76,
       "views": 27,
       "unique_visitors": 10
     },
@@ -159,8 +159,8 @@
       "url": "https://github.com/araizcorp/crack-dovecot",
       "stars": 0,
       "forks": 0,
-      "clones": 72,
-      "unique_cloners": 45,
+      "clones": 73,
+      "unique_cloners": 46,
       "views": 3,
       "unique_visitors": 2
     },
@@ -173,6 +173,16 @@
       "unique_cloners": 46,
       "views": 3,
       "unique_visitors": 3
+    },
+    "FailStation-MYSQLCLIENT": {
+      "name": "FailStation-MYSQLCLIENT",
+      "url": "https://github.com/araizcorp/FailStation-MYSQLCLIENT",
+      "stars": 0,
+      "forks": 0,
+      "clones": 55,
+      "unique_cloners": 39,
+      "views": 2,
+      "unique_visitors": 1
     },
     "FailStation-FWFORGE": {
       "name": "FailStation-FWFORGE",
@@ -194,34 +204,24 @@
       "views": 11,
       "unique_visitors": 3
     },
-    "FailStation-MYSQLCLIENT": {
-      "name": "FailStation-MYSQLCLIENT",
-      "url": "https://github.com/araizcorp/FailStation-MYSQLCLIENT",
+    "FailStation-JINJARUN": {
+      "name": "FailStation-JINJARUN",
+      "url": "https://github.com/araizcorp/FailStation-JINJARUN",
       "stars": 0,
       "forks": 0,
-      "clones": 49,
-      "unique_cloners": 34,
+      "clones": 52,
+      "unique_cloners": 35,
       "views": 2,
-      "unique_visitors": 1
+      "unique_visitors": 2
     },
     "Serket": {
       "name": "Serket",
       "url": "https://github.com/araizcorp/Serket",
       "stars": 1,
       "forks": 0,
-      "clones": 46,
-      "unique_cloners": 30,
+      "clones": 47,
+      "unique_cloners": 31,
       "views": 6,
-      "unique_visitors": 2
-    },
-    "FailStation-JINJARUN": {
-      "name": "FailStation-JINJARUN",
-      "url": "https://github.com/araizcorp/FailStation-JINJARUN",
-      "stars": 0,
-      "forks": 0,
-      "clones": 45,
-      "unique_cloners": 29,
-      "views": 2,
       "unique_visitors": 2
     },
     "ParamStrike": {
@@ -239,8 +239,8 @@
       "url": "https://github.com/araizcorp/FailStation-JINJAINJECT",
       "stars": 0,
       "forks": 0,
-      "clones": 33,
-      "unique_cloners": 23,
+      "clones": 37,
+      "unique_cloners": 27,
       "views": 3,
       "unique_visitors": 2
     },
