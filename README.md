@@ -40,13 +40,13 @@ AraizCorp LLC develops practical resources for penetration testers, red team ope
 <!-- TRAFFIC_START -->
 ## Live Repository Traffic (14-day rolling window)
 
-**Total across public repos:** \`4490\` clones · \`2404\` views *(Updated: 2026-12-27 13:44 UTC)*
+**Total across public repos:** \`4490\` clones · \`2404\` views *(Updated: 2026-12-27 22:32 UTC)*
 
 | Repository | Clones | Unique cloners | Views | Unique visitors | Stars | Forks |
 |---|---:|---:|---:|---:|---:|---:|
 | [CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS) | 633 | 476 | 462 | 227 | 1 | 1 |
 | [CVE-2026-42271-MCPFORGE](https://github.com/araizcorp/CVE-2026-42271-MCPFORGE) | 311 | 196 | 230 | 42 | 2 | 0 |
-| [CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC) | 304 | 224 | 108 | 59 | 0 | 0 |
+| [CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC) | 304 | 224 | 108 | 59 | 1 | 0 |
 | [CVE-2026-9198-FLOWWEAVER](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER) | 294 | 177 | 209 | 28 | 0 | 0 |
 | [CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS) | 287 | 218 | 289 | 98 | 1 | 0 |
 | [CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH) | 253 | 160 | 206 | 39 | 0 | 0 |

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 13:44 UTC",
+  "updated_at": "2026-12-27 22:32 UTC",
   "window_days": 14,
   "total_clones": 4490,
   "total_views": 2404,
@@ -27,7 +27,7 @@
     "CVE-2026-63077-HADES-TC": {
       "name": "CVE-2026-63077-HADES-TC",
       "url": "https://github.com/araizcorp/CVE-2026-63077-HADES-TC",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "clones": 304,
       "unique_cloners": 224,
