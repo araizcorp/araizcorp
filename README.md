@@ -96,3 +96,5 @@ All material is intended for systems you own or are explicitly authorized to tes
 - Medium: [@araizcorp](https://medium.com/@araizcorp)
 
 <p align="center"><sub>© 2026 AraizCorp LLC</sub></p>
+
+[![CoderCard for @AraizCorp](https://coderlegion.com/codercard/AraizCorp.svg)](https://coderlegion.com/user/AraizCorp?ref=7227&utm_source=codercard&utm_medium=embed)
