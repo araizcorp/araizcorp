@@ -40,39 +40,39 @@ AraizCorp LLC develops practical resources for penetration testers, red team ope
 <!-- TRAFFIC_START -->
 ## Live Repository Traffic (14-day rolling window)
 
-**Total across public repos:** \`4490\` clones · \`2404\` views *(Updated: 2026-12-27 22:32 UTC)*
+**Total across public repos:** \`4591\` clones · \`2361\` views *(Updated: 2026-12-28 07:04 UTC)*
 
 | Repository | Clones | Unique cloners | Views | Unique visitors | Stars | Forks |
 |---|---:|---:|---:|---:|---:|---:|
 | [CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS) | 633 | 476 | 462 | 227 | 1 | 1 |
-| [CVE-2026-42271-MCPFORGE](https://github.com/araizcorp/CVE-2026-42271-MCPFORGE) | 311 | 196 | 230 | 42 | 2 | 0 |
+| [CVE-2026-42271-MCPFORGE](https://github.com/araizcorp/CVE-2026-42271-MCPFORGE) | 314 | 199 | 232 | 43 | 2 | 0 |
 | [CVE-2026-63077-HADES-TC](https://github.com/araizcorp/CVE-2026-63077-HADES-TC) | 304 | 224 | 108 | 59 | 1 | 0 |
-| [CVE-2026-9198-FLOWWEAVER](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER) | 294 | 177 | 209 | 28 | 0 | 0 |
-| [CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS) | 287 | 218 | 289 | 98 | 1 | 0 |
+| [CVE-2026-9198-FLOWWEAVER](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER) | 298 | 181 | 210 | 29 | 0 | 0 |
+| [araizcorp](https://github.com/araizcorp/araizcorp) | 272 | 102 | 12 | 7 | 0 | 0 |
 | [CVE-2026-123158-SALTPHANTOM-SSH](https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH) | 253 | 160 | 206 | 39 | 0 | 0 |
-| [CVE-2026-22200-THREADFALL](https://github.com/araizcorp/CVE-2026-22200-THREADFALL) | 237 | 156 | 42 | 27 | 0 | 0 |
-| [CVE-2026-24061-ROOTLINE](https://github.com/araizcorp/CVE-2026-24061-ROOTLINE) | 236 | 158 | 260 | 37 | 0 | 0 |
+| [CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS) | 252 | 198 | 235 | 83 | 1 | 0 |
+| [CVE-2026-22200-THREADFALL](https://github.com/araizcorp/CVE-2026-22200-THREADFALL) | 240 | 158 | 42 | 27 | 0 | 0 |
+| [CVE-2026-24061-ROOTLINE](https://github.com/araizcorp/CVE-2026-24061-ROOTLINE) | 237 | 159 | 260 | 37 | 0 | 0 |
+| [StackSentry](https://github.com/araizcorp/StackSentry) | 223 | 106 | 19 | 4 | 0 | 0 |
 | [CVE-2026-54121-MORRIGAN-ADCS](https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS) | 219 | 151 | 111 | 54 | 1 | 1 |
-| [araizcorp](https://github.com/araizcorp/araizcorp) | 203 | 84 | 12 | 7 | 0 | 0 |
 | [ParamStrike](https://github.com/araizcorp/ParamStrike) | 190 | 92 | 11 | 1 | 0 | 0 |
-| [StackSentry](https://github.com/araizcorp/StackSentry) | 180 | 82 | 18 | 3 | 0 | 0 |
-| [CVE-2021-42278-CVE-2021-42287-FROSTPAC](https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC) | 154 | 107 | 135 | 10 | 0 | 0 |
+| [CVE-2021-42278-CVE-2021-42287-FROSTPAC](https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC) | 155 | 108 | 135 | 10 | 0 | 0 |
 | [araizcorp-writeups](https://github.com/araizcorp/araizcorp-writeups) | 116 | 64 | 73 | 32 | 0 | 0 |
 | [RDPWEAVER](https://github.com/araizcorp/RDPWEAVER) | 110 | 76 | 27 | 10 | 1 | 0 |
 | [FrostBuster](https://github.com/araizcorp/FrostBuster) | 107 | 58 | 3 | 1 | 0 | 0 |
-| [CVE-2026-105519-JANUS-IIS](https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS) | 103 | 99 | 27 | 16 | 0 | 0 |
+| [CVE-2026-105519-JANUS-IIS](https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS) | 106 | 101 | 27 | 16 | 0 | 0 |
 | [NO-CVE-FROSTWIRE](https://github.com/araizcorp/NO-CVE-FROSTWIRE) | 90 | 56 | 6 | 2 | 0 | 0 |
-| [FailStation-LUAEXEC](https://github.com/araizcorp/FailStation-LUAEXEC) | 76 | 52 | 3 | 3 | 0 | 0 |
+| [FailStation-LUAEXEC](https://github.com/araizcorp/FailStation-LUAEXEC) | 82 | 58 | 8 | 6 | 0 | 0 |
 | [crack-dovecot](https://github.com/araizcorp/crack-dovecot) | 73 | 46 | 3 | 2 | 0 | 0 |
 | [FailStation-FWFORGE](https://github.com/araizcorp/FailStation-FWFORGE) | 61 | 45 | 110 | 8 | 0 | 0 |
 | [FailStation-MYSQLCLIENT](https://github.com/araizcorp/FailStation-MYSQLCLIENT) | 55 | 39 | 2 | 1 | 0 | 0 |
-| [FailStation-JINJARUN](https://github.com/araizcorp/FailStation-JINJARUN) | 52 | 35 | 2 | 2 | 0 | 0 |
-| [Serket](https://github.com/araizcorp/Serket) | 47 | 31 | 6 | 2 | 1 | 0 |
-| [FailStation-JINJAINJECT](https://github.com/araizcorp/FailStation-JINJAINJECT) | 37 | 27 | 3 | 2 | 0 | 0 |
+| [FailStation-JINJARUN](https://github.com/araizcorp/FailStation-JINJARUN) | 54 | 37 | 3 | 2 | 0 | 0 |
+| [Serket](https://github.com/araizcorp/Serket) | 45 | 29 | 7 | 3 | 1 | 0 |
+| [FailStation-JINJAINJECT](https://github.com/araizcorp/FailStation-JINJAINJECT) | 39 | 29 | 3 | 2 | 0 | 0 |
 | [hackthebox-tryhackme-writeups](https://github.com/araizcorp/hackthebox-tryhackme-writeups) | 21 | 20 | 21 | 10 | 0 | 0 |
-| [linux-privilege-escalation-playbook](https://github.com/araizcorp/linux-privilege-escalation-playbook) | 17 | 16 | 3 | 3 | 1 | 0 |
-| [active-directory-redteam-playbook](https://github.com/araizcorp/active-directory-redteam-playbook) | 11 | 10 | 15 | 8 | 0 | 0 |
-| [redteam-pivoting-and-tunneling](https://github.com/araizcorp/redteam-pivoting-and-tunneling) | 8 | 8 | 7 | 7 | 0 | 0 |
+| [linux-privilege-escalation-playbook](https://github.com/araizcorp/linux-privilege-escalation-playbook) | 17 | 16 | 2 | 2 | 1 | 0 |
+| [active-directory-redteam-playbook](https://github.com/araizcorp/active-directory-redteam-playbook) | 11 | 10 | 16 | 9 | 0 | 0 |
+| [redteam-pivoting-and-tunneling](https://github.com/araizcorp/redteam-pivoting-and-tunneling) | 9 | 9 | 7 | 7 | 0 | 0 |
 | [keyring](https://github.com/araizcorp/keyring) | 5 | 5 | 0 | 0 | 0 | 0 |
 <!-- TRAFFIC_END -->
 
