@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29 20:14 UTC",
+  "updated_at": "2026-12-30 06:55 UTC",
   "window_days": 14,
-  "total_clones": 4559,
-  "total_views": 2255,
+  "total_clones": 4558,
+  "total_views": 2245,
   "tools": {
     "CVE-2026-142748-ORPHEUS-IIS": {
       "name": "CVE-2026-142748-ORPHEUS-IIS",
       "url": "https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS",
       "stars": 1,
       "forks": 1,
-      "clones": 477,
-      "unique_cloners": 378,
-      "views": 349,
-      "unique_visitors": 173
+      "clones": 450,
+      "unique_cloners": 360,
+      "views": 304,
+      "unique_visitors": 160
     },
     "CVE-2026-63077-HADES-TC": {
       "name": "CVE-2026-63077-HADES-TC",
@@ -29,10 +29,10 @@
       "url": "https://github.com/araizcorp/CVE-2026-42271-MCPFORGE",
       "stars": 2,
       "forks": 0,
-      "clones": 322,
-      "unique_cloners": 207,
-      "views": 243,
-      "unique_visitors": 45
+      "clones": 331,
+      "unique_cloners": 215,
+      "views": 257,
+      "unique_visitors": 49
     },
     "araizcorp": {
       "name": "araizcorp",
@@ -59,60 +59,60 @@
       "url": "https://github.com/araizcorp/CVE-2026-22200-THREADFALL",
       "stars": 0,
       "forks": 0,
-      "clones": 245,
-      "unique_cloners": 163,
-      "views": 46,
-      "unique_visitors": 29
+      "clones": 249,
+      "unique_cloners": 167,
+      "views": 49,
+      "unique_visitors": 30
     },
     "StackSentry": {
       "name": "StackSentry",
       "url": "https://github.com/araizcorp/StackSentry",
       "stars": 0,
       "forks": 0,
-      "clones": 245,
-      "unique_cloners": 116,
-      "views": 19,
-      "unique_visitors": 4
+      "clones": 249,
+      "unique_cloners": 119,
+      "views": 20,
+      "unique_visitors": 5
     },
     "CVE-2026-24061-ROOTLINE": {
       "name": "CVE-2026-24061-ROOTLINE",
       "url": "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE",
       "stars": 0,
       "forks": 0,
-      "clones": 242,
-      "unique_cloners": 164,
-      "views": 261,
-      "unique_visitors": 38
+      "clones": 245,
+      "unique_cloners": 167,
+      "views": 264,
+      "unique_visitors": 39
     },
     "CVE-2026-54121-MORRIGAN-ADCS": {
       "name": "CVE-2026-54121-MORRIGAN-ADCS",
       "url": "https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS",
       "stars": 1,
       "forks": 1,
-      "clones": 235,
-      "unique_cloners": 166,
-      "views": 120,
-      "unique_visitors": 59
+      "clones": 243,
+      "unique_cloners": 173,
+      "views": 128,
+      "unique_visitors": 61
     },
     "ParamStrike": {
       "name": "ParamStrike",
       "url": "https://github.com/araizcorp/ParamStrike",
       "stars": 0,
       "forks": 0,
-      "clones": 226,
-      "unique_cloners": 112,
-      "views": 12,
-      "unique_visitors": 2
+      "clones": 228,
+      "unique_cloners": 113,
+      "views": 16,
+      "unique_visitors": 3
     },
     "CVE-2026-88235-DAEDALUS-CBS": {
       "name": "CVE-2026-88235-DAEDALUS-CBS",
       "url": "https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS",
       "stars": 1,
       "forks": 1,
-      "clones": 218,
-      "unique_cloners": 177,
-      "views": 219,
-      "unique_visitors": 78
+      "clones": 211,
+      "unique_cloners": 171,
+      "views": 209,
+      "unique_visitors": 72
     },
     "CVE-2026-123158-SALTPHANTOM-SSH": {
       "name": "CVE-2026-123158-SALTPHANTOM-SSH",
@@ -129,10 +129,10 @@
       "url": "https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC",
       "stars": 0,
       "forks": 0,
-      "clones": 167,
-      "unique_cloners": 115,
-      "views": 137,
-      "unique_visitors": 11
+      "clones": 170,
+      "unique_cloners": 118,
+      "views": 140,
+      "unique_visitors": 12
     },
     "FrostBuster": {
       "name": "FrostBuster",
@@ -141,8 +141,8 @@
       "forks": 0,
       "clones": 151,
       "unique_cloners": 86,
-      "views": 4,
-      "unique_visitors": 2
+      "views": 8,
+      "unique_visitors": 3
     },
     "RDPWEAVER": {
       "name": "RDPWEAVER",
@@ -159,28 +159,28 @@
       "url": "https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS",
       "stars": 0,
       "forks": 0,
-      "clones": 112,
-      "unique_cloners": 106,
-      "views": 24,
-      "unique_visitors": 17
+      "clones": 118,
+      "unique_cloners": 111,
+      "views": 27,
+      "unique_visitors": 19
     },
     "NO-CVE-FROSTWIRE": {
       "name": "NO-CVE-FROSTWIRE",
       "url": "https://github.com/araizcorp/NO-CVE-FROSTWIRE",
       "stars": 0,
       "forks": 0,
-      "clones": 91,
-      "unique_cloners": 57,
-      "views": 6,
-      "unique_visitors": 2
+      "clones": 92,
+      "unique_cloners": 58,
+      "views": 12,
+      "unique_visitors": 3
     },
     "FailStation-LUAEXEC": {
       "name": "FailStation-LUAEXEC",
       "url": "https://github.com/araizcorp/FailStation-LUAEXEC",
       "stars": 0,
       "forks": 0,
-      "clones": 87,
-      "unique_cloners": 63,
+      "clones": 90,
+      "unique_cloners": 66,
       "views": 11,
       "unique_visitors": 8
     },
@@ -189,28 +189,18 @@
       "url": "https://github.com/araizcorp/crack-dovecot",
       "stars": 0,
       "forks": 0,
-      "clones": 74,
-      "unique_cloners": 47,
+      "clones": 75,
+      "unique_cloners": 48,
       "views": 3,
       "unique_visitors": 2
-    },
-    "araizcorp-writeups": {
-      "name": "araizcorp-writeups",
-      "url": "https://github.com/araizcorp/araizcorp-writeups",
-      "stars": 0,
-      "forks": 0,
-      "clones": 71,
-      "unique_cloners": 42,
-      "views": 52,
-      "unique_visitors": 24
     },
     "FailStation-FWFORGE": {
       "name": "FailStation-FWFORGE",
       "url": "https://github.com/araizcorp/FailStation-FWFORGE",
       "stars": 0,
       "forks": 0,
-      "clones": 68,
-      "unique_cloners": 52,
+      "clones": 72,
+      "unique_cloners": 56,
       "views": 128,
       "unique_visitors": 14
     },
@@ -229,10 +219,20 @@
       "url": "https://github.com/araizcorp/FailStation-JINJARUN",
       "stars": 0,
       "forks": 0,
-      "clones": 57,
-      "unique_cloners": 40,
+      "clones": 58,
+      "unique_cloners": 41,
       "views": 3,
       "unique_visitors": 2
+    },
+    "araizcorp-writeups": {
+      "name": "araizcorp-writeups",
+      "url": "https://github.com/araizcorp/araizcorp-writeups",
+      "stars": 0,
+      "forks": 0,
+      "clones": 55,
+      "unique_cloners": 37,
+      "views": 47,
+      "unique_visitors": 20
     },
     "Serket": {
       "name": "Serket",
@@ -271,7 +271,7 @@
       "forks": 0,
       "clones": 18,
       "unique_cloners": 17,
-      "views": 2,
+      "views": 3,
       "unique_visitors": 2
     },
     "active-directory-redteam-playbook": {
