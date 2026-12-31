@@ -1,18 +1,28 @@
 {
-  "updated_at": "2026-12-30 19:46 UTC",
+  "updated_at": "2026-12-31 06:57 UTC",
   "window_days": 14,
-  "total_clones": 4582,
-  "total_views": 2169,
+  "total_clones": 4590,
+  "total_views": 2130,
   "tools": {
     "CVE-2026-142748-ORPHEUS-IIS": {
       "name": "CVE-2026-142748-ORPHEUS-IIS",
       "url": "https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS",
       "stars": 1,
       "forks": 1,
-      "clones": 450,
-      "unique_cloners": 360,
-      "views": 304,
-      "unique_visitors": 160
+      "clones": 454,
+      "unique_cloners": 349,
+      "views": 267,
+      "unique_visitors": 140
+    },
+    "araizcorp": {
+      "name": "araizcorp",
+      "url": "https://github.com/araizcorp/araizcorp",
+      "stars": 0,
+      "forks": 0,
+      "clones": 371,
+      "unique_cloners": 134,
+      "views": 15,
+      "unique_visitors": 9
     },
     "CVE-2026-63077-HADES-TC": {
       "name": "CVE-2026-63077-HADES-TC",
@@ -23,16 +33,6 @@
       "unique_cloners": 261,
       "views": 148,
       "unique_visitors": 75
-    },
-    "araizcorp": {
-      "name": "araizcorp",
-      "url": "https://github.com/araizcorp/araizcorp",
-      "stars": 0,
-      "forks": 0,
-      "clones": 336,
-      "unique_cloners": 124,
-      "views": 15,
-      "unique_visitors": 9
     },
     "CVE-2026-42271-MCPFORGE": {
       "name": "CVE-2026-42271-MCPFORGE",
@@ -59,8 +59,8 @@
       "url": "https://github.com/araizcorp/CVE-2026-22200-THREADFALL",
       "stars": 0,
       "forks": 0,
-      "clones": 249,
-      "unique_cloners": 167,
+      "clones": 253,
+      "unique_cloners": 170,
       "views": 49,
       "unique_visitors": 30
     },
@@ -74,25 +74,25 @@
       "views": 20,
       "unique_visitors": 5
     },
-    "CVE-2026-24061-ROOTLINE": {
-      "name": "CVE-2026-24061-ROOTLINE",
-      "url": "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE",
-      "stars": 0,
-      "forks": 0,
-      "clones": 245,
-      "unique_cloners": 167,
-      "views": 264,
-      "unique_visitors": 39
-    },
     "CVE-2026-54121-MORRIGAN-ADCS": {
       "name": "CVE-2026-54121-MORRIGAN-ADCS",
       "url": "https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS",
       "stars": 1,
       "forks": 1,
-      "clones": 243,
-      "unique_cloners": 173,
-      "views": 128,
-      "unique_visitors": 61
+      "clones": 247,
+      "unique_cloners": 177,
+      "views": 130,
+      "unique_visitors": 62
+    },
+    "CVE-2026-24061-ROOTLINE": {
+      "name": "CVE-2026-24061-ROOTLINE",
+      "url": "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE",
+      "stars": 0,
+      "forks": 0,
+      "clones": 246,
+      "unique_cloners": 168,
+      "views": 264,
+      "unique_visitors": 39
     },
     "ParamStrike": {
       "name": "ParamStrike",
@@ -119,20 +119,10 @@
       "url": "https://github.com/araizcorp/CVE-2021-42278-CVE-2021-42287-FROSTPAC",
       "stars": 0,
       "forks": 0,
-      "clones": 170,
-      "unique_cloners": 118,
+      "clones": 171,
+      "unique_cloners": 119,
       "views": 140,
       "unique_visitors": 12
-    },
-    "CVE-2026-123158-SALTPHANTOM-SSH": {
-      "name": "CVE-2026-123158-SALTPHANTOM-SSH",
-      "url": "https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH",
-      "stars": 0,
-      "forks": 0,
-      "clones": 158,
-      "unique_cloners": 103,
-      "views": 68,
-      "unique_visitors": 34
     },
     "FrostBuster": {
       "name": "FrostBuster",
@@ -141,7 +131,7 @@
       "forks": 0,
       "clones": 151,
       "unique_cloners": 86,
-      "views": 8,
+      "views": 9,
       "unique_visitors": 3
     },
     "RDPWEAVER": {
@@ -149,8 +139,8 @@
       "url": "https://github.com/araizcorp/RDPWEAVER",
       "stars": 1,
       "forks": 0,
-      "clones": 123,
-      "unique_cloners": 88,
+      "clones": 125,
+      "unique_cloners": 90,
       "views": 31,
       "unique_visitors": 11
     },
@@ -159,10 +149,20 @@
       "url": "https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS",
       "stars": 0,
       "forks": 0,
-      "clones": 118,
-      "unique_cloners": 111,
-      "views": 27,
-      "unique_visitors": 19
+      "clones": 120,
+      "unique_cloners": 113,
+      "views": 29,
+      "unique_visitors": 21
+    },
+    "CVE-2026-123158-SALTPHANTOM-SSH": {
+      "name": "CVE-2026-123158-SALTPHANTOM-SSH",
+      "url": "https://github.com/araizcorp/CVE-2026-123158-SALTPHANTOM-SSH",
+      "stars": 0,
+      "forks": 0,
+      "clones": 106,
+      "unique_cloners": 70,
+      "views": 60,
+      "unique_visitors": 28
     },
     "NO-CVE-FROSTWIRE": {
       "name": "NO-CVE-FROSTWIRE",
@@ -209,8 +209,8 @@
       "url": "https://github.com/araizcorp/FailStation-MYSQLCLIENT",
       "stars": 0,
       "forks": 0,
-      "clones": 60,
-      "unique_cloners": 44,
+      "clones": 63,
+      "unique_cloners": 45,
       "views": 2,
       "unique_visitors": 1
     },
@@ -249,9 +249,9 @@
       "url": "https://github.com/araizcorp/FailStation-JINJAINJECT",
       "stars": 0,
       "forks": 0,
-      "clones": 43,
-      "unique_cloners": 33,
-      "views": 5,
+      "clones": 47,
+      "unique_cloners": 35,
+      "views": 6,
       "unique_visitors": 3
     },
     "hackthebox-tryhackme-writeups": {
