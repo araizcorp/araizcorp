@@ -1,18 +1,28 @@
 {
-  "updated_at": "2027-01-01 07:21 UTC",
+  "updated_at": "2027-01-01 20:11 UTC",
   "window_days": 14,
-  "total_clones": 4614,
-  "total_views": 2174,
+  "total_clones": 4629,
+  "total_views": 2179,
   "tools": {
     "CVE-2026-142748-ORPHEUS-IIS": {
       "name": "CVE-2026-142748-ORPHEUS-IIS",
       "url": "https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS",
       "stars": 1,
       "forks": 1,
-      "clones": 454,
-      "unique_cloners": 349,
-      "views": 267,
-      "unique_visitors": 140
+      "clones": 427,
+      "unique_cloners": 330,
+      "views": 250,
+      "unique_visitors": 130
+    },
+    "araizcorp": {
+      "name": "araizcorp",
+      "url": "https://github.com/araizcorp/araizcorp",
+      "stars": 0,
+      "forks": 0,
+      "clones": 397,
+      "unique_cloners": 139,
+      "views": 15,
+      "unique_visitors": 9
     },
     "CVE-2026-63077-HADES-TC": {
       "name": "CVE-2026-63077-HADES-TC",
@@ -24,25 +34,15 @@
       "views": 155,
       "unique_visitors": 78
     },
-    "araizcorp": {
-      "name": "araizcorp",
-      "url": "https://github.com/araizcorp/araizcorp",
-      "stars": 0,
-      "forks": 0,
-      "clones": 371,
-      "unique_cloners": 134,
-      "views": 15,
-      "unique_visitors": 9
-    },
     "CVE-2026-42271-MCPFORGE": {
       "name": "CVE-2026-42271-MCPFORGE",
       "url": "https://github.com/araizcorp/CVE-2026-42271-MCPFORGE",
       "stars": 2,
       "forks": 0,
-      "clones": 336,
-      "unique_cloners": 220,
-      "views": 268,
-      "unique_visitors": 54
+      "clones": 338,
+      "unique_cloners": 222,
+      "views": 277,
+      "unique_visitors": 57
     },
     "CVE-2026-9198-FLOWWEAVER": {
       "name": "CVE-2026-9198-FLOWWEAVER",
@@ -51,8 +51,8 @@
       "forks": 0,
       "clones": 310,
       "unique_cloners": 193,
-      "views": 223,
-      "unique_visitors": 40
+      "views": 226,
+      "unique_visitors": 42
     },
     "CVE-2026-54121-MORRIGAN-ADCS": {
       "name": "CVE-2026-54121-MORRIGAN-ADCS",
@@ -99,8 +99,8 @@
       "url": "https://github.com/araizcorp/ParamStrike",
       "stars": 0,
       "forks": 0,
-      "clones": 228,
-      "unique_cloners": 113,
+      "clones": 229,
+      "unique_cloners": 114,
       "views": 17,
       "unique_visitors": 3
     },
@@ -149,10 +149,10 @@
       "url": "https://github.com/araizcorp/CVE-2026-105519-JANUS-IIS",
       "stars": 0,
       "forks": 0,
-      "clones": 120,
-      "unique_cloners": 113,
-      "views": 29,
-      "unique_visitors": 21
+      "clones": 121,
+      "unique_cloners": 114,
+      "views": 31,
+      "unique_visitors": 22
     },
     "FailStation-LUAEXEC": {
       "name": "FailStation-LUAEXEC",
@@ -189,8 +189,8 @@
       "url": "https://github.com/araizcorp/FailStation-FWFORGE",
       "stars": 0,
       "forks": 0,
-      "clones": 77,
-      "unique_cloners": 59,
+      "clones": 80,
+      "unique_cloners": 62,
       "views": 134,
       "unique_visitors": 15
     },
@@ -204,24 +204,24 @@
       "views": 4,
       "unique_visitors": 3
     },
-    "FailStation-MYSQLCLIENT": {
-      "name": "FailStation-MYSQLCLIENT",
-      "url": "https://github.com/araizcorp/FailStation-MYSQLCLIENT",
-      "stars": 0,
-      "forks": 0,
-      "clones": 63,
-      "unique_cloners": 45,
-      "views": 2,
-      "unique_visitors": 1
-    },
     "FailStation-JINJARUN": {
       "name": "FailStation-JINJARUN",
       "url": "https://github.com/araizcorp/FailStation-JINJARUN",
       "stars": 0,
       "forks": 0,
-      "clones": 62,
-      "unique_cloners": 43,
-      "views": 3,
+      "clones": 64,
+      "unique_cloners": 45,
+      "views": 4,
+      "unique_visitors": 3
+    },
+    "FailStation-MYSQLCLIENT": {
+      "name": "FailStation-MYSQLCLIENT",
+      "url": "https://github.com/araizcorp/FailStation-MYSQLCLIENT",
+      "stars": 0,
+      "forks": 0,
+      "clones": 64,
+      "unique_cloners": 46,
+      "views": 4,
       "unique_visitors": 2
     },
     "Serket": {
@@ -269,10 +269,10 @@
       "url": "https://github.com/araizcorp/linux-privilege-escalation-playbook",
       "stars": 2,
       "forks": 1,
-      "clones": 20,
-      "unique_cloners": 19,
-      "views": 4,
-      "unique_visitors": 3
+      "clones": 25,
+      "unique_cloners": 24,
+      "views": 9,
+      "unique_visitors": 5
     },
     "active-directory-redteam-playbook": {
       "name": "active-directory-redteam-playbook",
@@ -299,8 +299,8 @@
       "url": "https://github.com/araizcorp/keyring",
       "stars": 0,
       "forks": 0,
-      "clones": 4,
-      "unique_cloners": 4,
+      "clones": 5,
+      "unique_cloners": 5,
       "views": 0,
       "unique_visitors": 0
     }
