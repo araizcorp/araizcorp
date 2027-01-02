@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-02 06:52 UTC",
+  "updated_at": "2027-01-02 18:37 UTC",
   "window_days": 14,
-  "total_clones": 4394,
-  "total_views": 2114,
+  "total_clones": 4309,
+  "total_views": 2099,
   "tools": {
     "araizcorp": {
       "name": "araizcorp",
       "url": "https://github.com/araizcorp/araizcorp",
       "stars": 0,
       "forks": 0,
-      "clones": 397,
-      "unique_cloners": 139,
-      "views": 15,
-      "unique_visitors": 9
+      "clones": 384,
+      "unique_cloners": 134,
+      "views": 12,
+      "unique_visitors": 8
     },
     "CVE-2026-142748-ORPHEUS-IIS": {
       "name": "CVE-2026-142748-ORPHEUS-IIS",
@@ -24,16 +24,6 @@
       "views": 233,
       "unique_visitors": 120
     },
-    "CVE-2026-42271-MCPFORGE": {
-      "name": "CVE-2026-42271-MCPFORGE",
-      "url": "https://github.com/araizcorp/CVE-2026-42271-MCPFORGE",
-      "stars": 2,
-      "forks": 0,
-      "clones": 338,
-      "unique_cloners": 222,
-      "views": 277,
-      "unique_visitors": 57
-    },
     "CVE-2026-63077-HADES-TC": {
       "name": "CVE-2026-63077-HADES-TC",
       "url": "https://github.com/araizcorp/CVE-2026-63077-HADES-TC",
@@ -43,6 +33,16 @@
       "unique_cloners": 236,
       "views": 154,
       "unique_visitors": 76
+    },
+    "CVE-2026-42271-MCPFORGE": {
+      "name": "CVE-2026-42271-MCPFORGE",
+      "url": "https://github.com/araizcorp/CVE-2026-42271-MCPFORGE",
+      "stars": 2,
+      "forks": 0,
+      "clones": 300,
+      "unique_cloners": 205,
+      "views": 279,
+      "unique_visitors": 57
     },
     "CVE-2026-9198-FLOWWEAVER": {
       "name": "CVE-2026-9198-FLOWWEAVER",
@@ -54,15 +54,15 @@
       "views": 226,
       "unique_visitors": 42
     },
-    "CVE-2026-54121-MORRIGAN-ADCS": {
-      "name": "CVE-2026-54121-MORRIGAN-ADCS",
-      "url": "https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS",
-      "stars": 1,
-      "forks": 1,
-      "clones": 254,
-      "unique_cloners": 184,
-      "views": 132,
-      "unique_visitors": 64
+    "CVE-2026-22200-THREADFALL": {
+      "name": "CVE-2026-22200-THREADFALL",
+      "url": "https://github.com/araizcorp/CVE-2026-22200-THREADFALL",
+      "stars": 0,
+      "forks": 0,
+      "clones": 256,
+      "unique_cloners": 173,
+      "views": 56,
+      "unique_visitors": 32
     },
     "StackSentry": {
       "name": "StackSentry",
@@ -74,23 +74,13 @@
       "views": 22,
       "unique_visitors": 7
     },
-    "CVE-2026-22200-THREADFALL": {
-      "name": "CVE-2026-22200-THREADFALL",
-      "url": "https://github.com/araizcorp/CVE-2026-22200-THREADFALL",
-      "stars": 0,
-      "forks": 0,
-      "clones": 253,
-      "unique_cloners": 170,
-      "views": 52,
-      "unique_visitors": 31
-    },
     "CVE-2026-24061-ROOTLINE": {
       "name": "CVE-2026-24061-ROOTLINE",
       "url": "https://github.com/araizcorp/CVE-2026-24061-ROOTLINE",
       "stars": 0,
       "forks": 0,
-      "clones": 246,
-      "unique_cloners": 168,
+      "clones": 248,
+      "unique_cloners": 170,
       "views": 266,
       "unique_visitors": 40
     },
@@ -99,10 +89,20 @@
       "url": "https://github.com/araizcorp/ParamStrike",
       "stars": 0,
       "forks": 0,
-      "clones": 229,
-      "unique_cloners": 114,
+      "clones": 230,
+      "unique_cloners": 115,
       "views": 17,
       "unique_visitors": 3
+    },
+    "CVE-2026-54121-MORRIGAN-ADCS": {
+      "name": "CVE-2026-54121-MORRIGAN-ADCS",
+      "url": "https://github.com/araizcorp/CVE-2026-54121-MORRIGAN-ADCS",
+      "stars": 1,
+      "forks": 1,
+      "clones": 207,
+      "unique_cloners": 161,
+      "views": 123,
+      "unique_visitors": 57
     },
     "CVE-2021-42278-CVE-2021-42287-FROSTPAC": {
       "name": "CVE-2021-42278-CVE-2021-42287-FROSTPAC",
@@ -159,8 +159,8 @@
       "url": "https://github.com/araizcorp/NO-CVE-FROSTWIRE",
       "stars": 0,
       "forks": 0,
-      "clones": 92,
-      "unique_cloners": 58,
+      "clones": 93,
+      "unique_cloners": 59,
       "views": 12,
       "unique_visitors": 3
     },
@@ -179,8 +179,8 @@
       "url": "https://github.com/araizcorp/FailStation-FWFORGE",
       "stars": 0,
       "forks": 0,
-      "clones": 80,
-      "unique_cloners": 62,
+      "clones": 83,
+      "unique_cloners": 65,
       "views": 134,
       "unique_visitors": 15
     },
@@ -204,6 +204,16 @@
       "views": 42,
       "unique_visitors": 24
     },
+    "FailStation-JINJARUN": {
+      "name": "FailStation-JINJARUN",
+      "url": "https://github.com/araizcorp/FailStation-JINJARUN",
+      "stars": 0,
+      "forks": 0,
+      "clones": 65,
+      "unique_cloners": 46,
+      "views": 5,
+      "unique_visitors": 3
+    },
     "FailStation-MYSQLCLIENT": {
       "name": "FailStation-MYSQLCLIENT",
       "url": "https://github.com/araizcorp/FailStation-MYSQLCLIENT",
@@ -214,23 +224,13 @@
       "views": 4,
       "unique_visitors": 2
     },
-    "FailStation-JINJARUN": {
-      "name": "FailStation-JINJARUN",
-      "url": "https://github.com/araizcorp/FailStation-JINJARUN",
-      "stars": 0,
-      "forks": 0,
-      "clones": 64,
-      "unique_cloners": 45,
-      "views": 4,
-      "unique_visitors": 3
-    },
     "FailStation-JINJAINJECT": {
       "name": "FailStation-JINJAINJECT",
       "url": "https://github.com/araizcorp/FailStation-JINJAINJECT",
       "stars": 0,
       "forks": 0,
-      "clones": 49,
-      "unique_cloners": 37,
+      "clones": 51,
+      "unique_cloners": 39,
       "views": 6,
       "unique_visitors": 3
     },
@@ -281,8 +281,8 @@
       "forks": 1,
       "clones": 12,
       "unique_cloners": 11,
-      "views": 19,
-      "unique_visitors": 8
+      "views": 11,
+      "unique_visitors": 5
     },
     "redteam-pivoting-and-tunneling": {
       "name": "redteam-pivoting-and-tunneling",
@@ -291,8 +291,8 @@
       "forks": 1,
       "clones": 11,
       "unique_cloners": 10,
-      "views": 10,
-      "unique_visitors": 8
+      "views": 8,
+      "unique_visitors": 6
     },
     "keyring": {
       "name": "keyring",
